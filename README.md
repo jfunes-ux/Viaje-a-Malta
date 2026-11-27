@@ -56,6 +56,8 @@ Y le das a crear filtro
 <img width="1920" height="952" alt="image" src="https://github.com/user-attachments/assets/775f1ae0-1b19-4c43-98be-3e3d301865e5" />
 <img width="1919" height="952" alt="image" src="https://github.com/user-attachments/assets/78a70c18-c8ba-4b52-ab6e-97a62a7a26bc" />
 
+**Enlace** https://calendar.google.com/calendar/u/0?cid=Y18wZGNmYTcxYjUzYzMxMGZmZjAzYmQ2ODZjNGMxMTMxOTcwOTVlYTFhMDkwNDMxNzA4MzNiYjQyODJiNmE5YmE5QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+
 
 ### 4.6 Hoja de cálculo de Google Sheets
 
