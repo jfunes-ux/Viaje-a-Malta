@@ -56,7 +56,7 @@ Y le das a crear filtro
 <img width="1920" height="952" alt="image" src="https://github.com/user-attachments/assets/775f1ae0-1b19-4c43-98be-3e3d301865e5" />
 <img width="1919" height="952" alt="image" src="https://github.com/user-attachments/assets/78a70c18-c8ba-4b52-ab6e-97a62a7a26bc" />
 
-**Enlace** https://calendar.google.com/calendar/u/0?cid=Y18wZGNmYTcxYjUzYzMxMGZmZjAzYmQ2ODZjNGMxMTMxOTcwOTVlYTFhMDkwNDMxNzA4MzNiYjQyODJiNmE5YmE5QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+**Enlace:** https://calendar.google.com/calendar/u/0?cid=Y18wZGNmYTcxYjUzYzMxMGZmZjAzYmQ2ODZjNGMxMTMxOTcwOTVlYTFhMDkwNDMxNzA4MzNiYjQyODJiNmE5YmE5QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 
 
 ### 4.6 Hoja de cálculo de Google Sheets
@@ -82,6 +82,8 @@ https://www.google.com/maps/dir/41.4580736,2.2052864/Malta/@40.2603674,5.6643682
 - [✓] Comprobar la función IF.
 - [✓] Crear una ruta en Google Maps.
 - [✓] Compartir el documento de Google Sheets.
+
+  **Enlace:** https://docs.google.com/document/d/1KwRHL_o99jvfESZZ0MfXxV4YMsz5QS323xjB8CTOntQ/edit?usp=sharing
 
 ## 7. Compartir el documento
 
